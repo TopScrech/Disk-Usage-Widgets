@@ -40,6 +40,12 @@
       },
     }, {
       "kind": "remote",
+      "repository": "https://github.com/TopScrech/SafariCover",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
       "repository": "https://github.com/TopScrech/ScrechKit",
       "version": {
         "up-to-next-major-version": "1.0.0",
@@ -125,6 +131,7 @@
             "External Drives/ExternalDriveSnapshot.swift",
             "External Drives/SavedExternalDrive.swift",
             "Settings/AppearancePreferenceModifier.swift",
+            "Settings/PrivacyPolicyButton.swift",
             "Settings/SavedExternalDriveRow.swift",
             "Settings/SettingsView.swift",
             "Storage/CapacityMetricView.swift",
@@ -322,6 +329,10 @@
         {
           "package": "Appearance",
           "product-name": "Appearance",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SafariCover",
+          "product-name": "SafariCover",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "ScrechKit",
