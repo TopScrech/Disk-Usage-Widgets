@@ -58,6 +58,10 @@ struct SettingsView: View {
                         .hapticOn(clearHapticTrigger, as: .warning)
                     }
                 }
+                
+                Section {
+                    PrivacyPolicyButton()
+                }
             }
             .navigationTitle("Settings")
             .toolbar {

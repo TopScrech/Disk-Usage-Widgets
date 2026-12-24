@@ -34,6 +34,10 @@ struct AppSettings: View {
                 Text("v\(version) (B\(build))")
                     .secondary()
             }
+            
+            Section {
+                PrivacyPolicyButton()
+            }
 #if DEBUG
             Section("Debug") {
                 Button(String("Reload all widgets")) {
